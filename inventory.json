@@ -1,0 +1,6 @@
+[
+  {"id": "sample-cloud-01", "environment": "aws", "backup": "stale", "monitoring": "enabled"},
+  {"id": "sample-rack-01", "environment": "idc", "backup": "current", "monitoring": "disabled"},
+  {"id": "sample-rack-02", "environment": "idc", "monitoring": "enabled"},
+  {"id": "sample-cloud-02", "environment": "aws", "backup": "current", "monitoring": "enabled"}
+]
